@@ -1,0 +1,6 @@
+owner: digi-bulk-marketing
+repo: chatbot-wonder
+provider: github
+releaseType: release
+private: false
+updaterCacheDirName: chatbot-wonder-updater
